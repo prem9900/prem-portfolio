@@ -15,7 +15,7 @@ const levelColor = {
 export function Skills() {
   return (
     <section id="skills" className="py-24 border-t border-neutral-100 dark:border-neutral-900">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
         <SectionHeading
           label="Skills"
           title="Technical Expertise"

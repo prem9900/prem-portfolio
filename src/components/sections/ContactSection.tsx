@@ -10,12 +10,12 @@ import { Button } from "@/components/ui/Button";
 export function ContactSection() {
   return (
     <section id="contact" className="py-24 border-t border-neutral-100 dark:border-neutral-900">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="max-w-2xl">
           <SectionHeading
             label="Contact"
             title="Let&apos;s work together"
-            description="Open to freelance projects, full-time roles, and interesting collaborations."
+            description="Open to full-time roles and contract engagements. Share your scope and timeline — I respond within one business day."
           />
 
           <FadeIn delay={0.1} className="flex flex-wrap gap-3">
@@ -23,7 +23,7 @@ export function ContactSection() {
               <Mail size={16} />
               Send an email
             </Button>
-            <Button href="/contact" variant="outline" size="lg">
+            <Button href="/contact" variant="outline" size="lg" className="rounded-md border-neutral-300 bg-white/60 dark:border-neutral-700 dark:bg-neutral-950/40">
               Contact form
               <ArrowRight size={15} />
             </Button>

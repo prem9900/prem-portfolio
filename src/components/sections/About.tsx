@@ -5,13 +5,13 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function About() {
   return (
-    <section id="about" className="py-24 border-t border-neutral-100 dark:border-neutral-900">
-      <div className="max-w-5xl mx-auto px-6">
+    <section id="about" className="border-t border-neutral-200/80 py-24 dark:border-neutral-800/80">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
           <div>
             <SectionHeading
               label="About"
-              title="Building things that solve real problems"
+              title="Engineering with clarity and ownership"
             />
             <FadeIn delay={0.1}>
               <div className="space-y-4 text-neutral-600 dark:text-neutral-400 leading-relaxed">
@@ -42,7 +42,7 @@ export function About() {
             ].map((stat) => (
               <div
                 key={stat.label}
-                className="p-5 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900/50"
+                className="rounded-xl border border-neutral-200/90 bg-white/60 p-5 shadow-sm dark:border-neutral-800 dark:bg-neutral-950/40"
               >
                 <p className="text-3xl font-bold text-neutral-900 dark:text-neutral-100 tracking-tight">
                   {stat.number}

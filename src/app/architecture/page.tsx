@@ -62,7 +62,7 @@ const patterns = [
 export default function ArchitecturePage() {
   return (
     <div className="pt-28 pb-24">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
         {/* Header */}
         <FadeIn>
           <p className="text-xs font-semibold tracking-widest uppercase text-blue-600 dark:text-blue-400 mb-3">

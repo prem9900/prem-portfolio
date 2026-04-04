@@ -32,7 +32,7 @@ const principles = [
 export function ArchitectureSection() {
   return (
     <section id="architecture" className="py-24 border-t border-neutral-100 dark:border-neutral-900">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
         <div className="flex items-end justify-between mb-12">
           <SectionHeading
             label="Architecture"

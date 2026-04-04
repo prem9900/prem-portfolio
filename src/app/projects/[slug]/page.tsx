@@ -33,7 +33,7 @@ export default async function ProjectPage({ params }: Props) {
 
   return (
     <div className="pt-28 pb-24">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
         {/* Back */}
         <FadeIn>
           <Link
