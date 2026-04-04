@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ExternalLink } from "lucide-react";
 import { motion } from "framer-motion";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -33,41 +33,56 @@ export function ProjectsSection() {
                 transition={{ duration: 0.2 }}
                 className="group"
               >
-                <Link href={`/projects/${project.slug}`}>
-                  <div className="p-5 rounded-xl border border-neutral-200 dark:border-neutral-800 hover:border-neutral-400 dark:hover:border-neutral-600 bg-white dark:bg-neutral-900/30 hover:bg-neutral-50 dark:hover:bg-neutral-900/60 transition-all duration-200">
-                    <div className="flex items-start justify-between gap-4">
-                      <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-2 mb-1.5 flex-wrap">
-                          <h3 className="font-semibold text-neutral-900 dark:text-neutral-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                            {project.title}
-                          </h3>
-                          <Badge
-                            variant={project.status === "Live" ? "success" : "warning"}
-                          >
-                            {project.status}
-                          </Badge>
-                        </div>
-                        <p className="text-sm text-neutral-600 dark:text-neutral-400 mb-3 line-clamp-2">
-                          {project.tagline}
-                        </p>
-                        <div className="flex flex-wrap gap-1.5">
-                          {project.techStack[0].items.slice(0, 4).map((tech) => (
-                            <span
-                              key={tech}
-                              className="px-2 py-0.5 text-xs font-mono rounded bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400"
-                            >
-                              {tech}
-                            </span>
-                          ))}
-                        </div>
+                <div className="p-5 rounded-xl border border-neutral-200 dark:border-neutral-800 hover:border-neutral-400 dark:hover:border-neutral-600 bg-white dark:bg-neutral-900/30 hover:bg-neutral-50 dark:hover:bg-neutral-900/60 transition-all duration-200">
+                  <div className="flex items-start justify-between gap-4">
+                    <Link href={`/projects/${project.slug}`} className="flex-1 min-w-0 group/link">
+                      <div className="flex items-center gap-2 mb-1.5 flex-wrap">
+                        <h3 className="font-semibold text-neutral-900 dark:text-neutral-100 group-hover/link:text-blue-600 dark:group-hover/link:text-blue-400 transition-colors">
+                          {project.title}
+                        </h3>
+                        <Badge
+                          variant={project.status === "Live" ? "success" : "warning"}
+                        >
+                          {project.status}
+                        </Badge>
                       </div>
-                      <ArrowRight
-                        size={16}
-                        className="text-neutral-400 dark:text-neutral-600 group-hover:text-blue-500 transition-colors flex-shrink-0 mt-1"
-                      />
+                      <p className="text-sm text-neutral-600 dark:text-neutral-400 mb-3 line-clamp-2">
+                        {project.tagline}
+                      </p>
+                      <div className="flex flex-wrap gap-1.5">
+                        {project.techStack[0].items.slice(0, 4).map((tech) => (
+                          <span
+                            key={tech}
+                            className="px-2 py-0.5 text-xs font-mono rounded bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </Link>
+                    <div className="flex flex-col items-end gap-2 flex-shrink-0">
+                      {project.links.live && (
+                        <a
+                          href={project.links.live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 rounded-md border border-neutral-200 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-800/80 px-2.5 py-1.5 text-xs font-medium text-neutral-700 dark:text-neutral-200 hover:border-blue-500/50 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                          title="Open live site"
+                        >
+                          <ExternalLink size={12} />
+                          Live site
+                        </a>
+                      )}
+                      <Link
+                        href={`/projects/${project.slug}`}
+                        className="inline-flex items-center gap-1 text-xs text-neutral-500 hover:text-blue-600 dark:hover:text-blue-400"
+                      >
+                        Case study
+                        <ArrowRight size={12} />
+                      </Link>
                     </div>
                   </div>
-                </Link>
+                </div>
               </motion.div>
             </FadeIn>
           ))}

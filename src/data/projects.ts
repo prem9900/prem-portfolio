@@ -110,6 +110,7 @@ export const projects: Project[] = [
       ],
     },
     links: {
+      live: "https://bloodwarriors.in/home",
       github: "https://github.com/prem9900",
     },
     highlights: [
@@ -205,6 +206,7 @@ export const projects: Project[] = [
       ],
     },
     links: {
+      live: "https://www.endthalassemia.bloodwarriors.in/",
       github: "https://github.com/prem9900",
     },
     highlights: [
@@ -223,7 +225,7 @@ export const projects: Project[] = [
       "A product analytics SaaS tool that tracks user events, visualizes funnels, and surfaces behavioral insights to help product teams make data-driven decisions.",
     longDescription:
       "Insighter is a product analytics platform built to give product managers and growth teams deep visibility into how users interact with their applications. It captures custom events via a lightweight JavaScript SDK, processes them through a streaming pipeline, and surfaces them as funnels, retention graphs, and user journey maps in a clean dashboard. The platform supports multi-project workspaces, team collaboration, and custom event schemas.",
-    status: "In Development",
+    status: "Live",
     role: "Product Engineer & Architect",
     duration: "Ongoing",
     techStack: [
@@ -308,6 +310,7 @@ export const projects: Project[] = [
       ],
     },
     links: {
+      live: "https://www.insighter.co.in/",
       github: "https://github.com/prem9900",
     },
     highlights: [
