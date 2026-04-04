@@ -47,7 +47,7 @@ export const experiences: Experience[] = [
     role: "Product Engineer & Architect",
     duration: "Jun 2024 – Present",
     location: "Remote",
-    type: "Full-time",
+    type: "Contract",
     description:
       "Building Insighter from the ground up — a product analytics SaaS platform. Responsible for product architecture, SDK development, data pipeline design, and frontend dashboard.",
     achievements: [
